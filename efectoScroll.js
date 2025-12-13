@@ -7,7 +7,7 @@
           // observer.unobserve(entry.target);
         }
       });
-    }, {threshold: 0.15});
+    }, {threshold: 0.65});
 
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   });
